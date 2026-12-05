@@ -16,11 +16,14 @@ Uso (a partir da raiz do repositório):
     python experimento/rodar_experimento.py --pasta CAMINHO/DOCS
     python experimento/rodar_experimento.py --pasta CAMINHO/DOCS --metadados CAMINHO/metadados.json
 
-metadados.json (opcional) segue o formato de data/rotulados.exemplo.json:
-    [{"arquivo": "doc1.pdf", "titulo": "...", "resumo": "...", "paginas": [17, 63]}, ...]
-"paginas" (opcional, só PDF) limita o texto a um intervalo de páginas do arquivo
-(numeração do leitor de PDF, 1 = primeira folha), para excluir pré-textuais,
-referências e anexos. Sem metadados, os documentos entram sem título e resumo.
+metadados.json (opcional): uma entrada por documento.
+    [{"documento": "nome curto", "arquivo": "doc1.pdf", "titulo": "...",
+      "resumo": "...", "paginas": [17, 63]}, ...]
+"paginas" (opcional, só PDF) limita o texto a um intervalo, ou a uma lista de
+intervalos ([[3, 13], [16, 27]]), de páginas do arquivo (numeração do leitor de
+PDF, 1 = primeira folha), para excluir pré-textuais, referências e anexos. Um
+mesmo arquivo pode aparecer em várias entradas (p. ex. um por capítulo).
+Sem metadados, cada arquivo é um documento, sem título e resumo.
 
 Saídas em experimento/resultados/:
     top5.csv                 planilha completa (documento, método, posição, ...)
@@ -118,40 +121,60 @@ def termos(s: str) -> set[str]:
 
 # ── Entrada ──────────────────────────────────────────────────────────────────
 
-def carregar_documentos(pasta: Path, metadados: Path | None) -> list[dict]:
-    meta = {}
-    if metadados:
-        for m in json.loads(metadados.read_text(encoding="utf-8")):
-            meta[m["arquivo"]] = m
+def _intervalos(paginas) -> list[list[int]]:
+    """[17, 63] ou [[3, 13], [16, 27]] → lista de intervalos [início, fim]."""
+    if not paginas:
+        return []
+    return [paginas] if isinstance(paginas[0], int) else paginas
 
+
+def _texto(caminho: Path, paginas) -> str:
+    intervalos = _intervalos(paginas)
+    if not intervalos or caminho.suffix.lower() != ".pdf":
+        return e5.extrair_texto(str(caminho))
+    pdf = e5.pymupdf.open(str(caminho))
+    texto = "".join(pdf[i].get_text() for a, b in intervalos for i in range(a - 1, b))
+    pdf.close()
+    return texto.strip()
+
+
+def carregar_documentos(pasta: Path, metadados: Path | None) -> list[dict]:
+    """
+    Com metadados: um documento por entrada (um arquivo pode gerar vários
+    documentos, p. ex. capítulos); arquivos da pasta sem entrada são ignorados.
+    Sem metadados: um documento por arquivo, sem título e resumo.
+    """
     arquivos = sorted(p for p in pasta.rglob("*")
                       if p.suffix.lower() in EXTENSOES and not p.name.startswith("~$"))
     if not arquivos:
         raise SystemExit(f"Nenhum documento ({', '.join(EXTENSOES)}) em {pasta}")
+    por_nome = {p.relative_to(pasta).as_posix(): p for p in arquivos}
 
-    docs = []
-    for p in arquivos:
-        rel = p.relative_to(pasta).as_posix()
-        m = meta.get(rel) or meta.get(p.name) or {}
-        paginas = m.get("paginas")
-        if paginas and p.suffix.lower() == ".pdf":
-            pdf = e5.pymupdf.open(str(p))
-            texto = "".join(pdf[i].get_text() for i in range(paginas[0] - 1, paginas[1])).strip()
-            pdf.close()
-        else:
-            texto = e5.extrair_texto(str(p))
+    entradas = (json.loads(metadados.read_text(encoding="utf-8")) if metadados
+                else [{"arquivo": n} for n in por_nome])
+
+    docs, usados = [], set()
+    for m in entradas:
+        p = por_nome.get(m["arquivo"])
+        if p is None:
+            raise SystemExit(f"Arquivo dos metadados não encontrado em {pasta}: {m['arquivo']}")
+        usados.add(m["arquivo"])
         docs.append({
-            "documento": rel,
-            "texto": texto,
-            "paginas": paginas,
+            "documento": m.get("documento") or m["arquivo"],
+            "arquivo": m["arquivo"],
+            "texto": _texto(p, m.get("paginas")),
+            "paginas": _intervalos(m.get("paginas")) or None,
             "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
             "titulo": (m.get("titulo") or "").strip() or None,
             "resumo": (m.get("resumo") or "").strip() or None,
         })
-    usados = {d["documento"] for d in docs} | {Path(d["documento"]).name for d in docs}
-    sobra = set(meta) - usados
-    if sobra:
-        print(f"⚠ Metadados sem arquivo correspondente: {sorted(sobra)}")
+
+    nomes = [d["documento"] for d in docs]
+    if len(set(nomes)) != len(nomes):
+        raise SystemExit("Nomes de documento repetidos nos metadados; use o campo 'documento'.")
+    fora = sorted(set(por_nome) - usados)
+    if fora:
+        print(f"⚠ Arquivos na pasta sem entrada nos metadados (ignorados): {fora}")
     return docs
 
 
@@ -349,7 +372,7 @@ def main():
         "torch": torch.__version__, "transformers": __import__("transformers").__version__,
         "sklearn": __import__("sklearn").__version__,
         "metodos": info,
-        "documentos": [{"documento": d["documento"], "sha256": d["sha256"], "paginas": d["paginas"],
+        "documentos": [{"documento": d["documento"], "arquivo": d["arquivo"], "sha256": d["sha256"], "paginas": d["paginas"],
                         "caracteres": len(d["texto"]),
                         "tem_titulo": bool(d["titulo"]), "tem_resumo": bool(d["resumo"])} for d in docs],
         "pares_unicos_avaliacao": len(pares), "linhas_planilha": len(linhas),
