@@ -1,0 +1,47 @@
+﻿documento;método;posição;código;n_termos_em_comum;termos_em_comum;tfidf_errou_top1;tfidf_P@5
+E-book Santos et al. cap. 5;e5;3;EM13MAT506;3;analisando area perimetro;sim;0,200
+E-book Santos et al. cap. 5;STS;2;EM13MAT301;5;areas conhecimento cotidiano problemas resolver;sim;0,200
+E-book Santos et al. cap. 5;e5;5;EM13MAT301;5;areas conhecimento cotidiano problemas resolver;sim;0,200
+E-book Santos et al. cap. 5;e5;1;EM13MAT508;6;analise geometricas identificar problemas propriedades resolucao;sim;0,200
+Artigo Braga et al. (2019);e5;3;EM13CHS203;6;campo cidade cultural diferentes espacial significados;sim;0,200
+E-book Santos et al. cap. 5;STS;4;EM13MAT306;6;comparar geometria plano problemas reais resolver;sim;0,200
+Artigo Braga et al. (2019);e5;5;EM13LGG104;6;compreensao diferentes diversos linguagens producao social;sim;0,200
+Caderno ISPN cap. 2;e5;3;EM13CNT206;6;acao biodiversidade conservacao importancia planeta politicas;não;0,400
+Caderno ISPN cap. 2;STS;3;EM13CNT206;6;acao biodiversidade conservacao importancia planeta politicas;não;0,400
+Caderno ISPN cap. 1;e5;5;EM13CHS203;6;campo cidade diferentes espacial fronteiras territorio;não;0,800
+E-book Santos et al. cap. 2;e5;1;EM13CNT206;7;acao ambientais avaliar biodiversidade conservacao importancia preservacao;não;0,400
+E-book Santos et al. cap. 2;STS;1;EM13CHS306;7;avaliar diferentes modelos naturais recursos socioeconomicos uso;não;0,400
+E-book Santos et al. cap. 2;STS;2;EM13CNT203;7;avaliar base energia fatores materia uso vida;não;0,400
+E-book Santos et al. cap. 2;STS;3;EM13CNT206;7;acao ambientais avaliar biodiversidade conservacao importancia preservacao;não;0,400
+E-book Santos et al. cap. 2;e5;4;EM13CHS306;7;avaliar diferentes modelos naturais recursos socioeconomicos uso;não;0,400
+Caderno ISPN cap. 1;STS;4;EM13CHS105;7;campo cidade cultura identificar natureza populacoes virtual;não;0,800
+Caderno ISPN cap. 3;e5;5;EM13CNT105;8;acoes ciclos efeitos humana individuais naturais promover vida;não;0,600
+Caderno ISPN cap. 2;e5;4;EM13CHS205;9;brasil culturais culturas destaque diferentes dimensoes politicas producao sociais;não;0,400
+Caderno ISPN cap. 1;STS;1;EM13CNT208;9;considerando diferentes diversidade evolucao historia natureza origem planeta principios;não;0,800
+Caderno ISPN cap. 1;e5;3;EM13CNT105;9;acoes ciclos consequencias efeitos fenomenos interpretar naturais promover vida;não;0,800
+Caderno ISPN cap. 2;STS;1;EM13CHS306;11;adocao comunidades diferentes economica modelos naturais planeta promocao recursos sistemas uso;não;0,400
+Caderno ISPN cap. 2;e5;2;EM13CHS306;11;adocao comunidades diferentes economica modelos naturais planeta promocao recursos sistemas uso;não;0,400
+Caderno ISPN cap. 3;e5;3;EM13CNT206;11;ambientais biodiversidade conservacao considerando efeitos garantia humana importancia planeta preservacao sustentabilidade;não;0,600
+Caderno ISPN cap. 3;STS;4;EM13CNT206;11;ambientais biodiversidade conservacao considerando efeitos garantia humana importancia planeta preservacao sustentabilidade;não;0,600
+Caderno ISPN cap. 1;e5;1;EM13CNT206;11;acao ambientais biodiversidade conservacao considerando discutir efeitos importancia planeta politicas sustentabilidade;não;0,800
+Capítulo Dias e Almeida (2021);e5;1;EM13LP50;11;analisar autores dialogam geral historico historicos literarios literatura momento obras relacoes;não;0,800
+Caderno ISPN cap. 1;STS;2;EM13CNT206;11;acao ambientais biodiversidade conservacao considerando discutir efeitos importancia planeta politicas sustentabilidade;não;0,800
+Capítulo Dias e Almeida (2021);e5;3;EM13LP49;11;diante dimensao literarios literatura mundo perspectiva politica social subjetiva textos vida;não;0,800
+Capítulo Dias e Almeida (2021);STS;3;EM13LP49;11;diante dimensao literarios literatura mundo perspectiva politica social subjetiva textos vida;não;0,800
+Artigo Braga et al. (2019);e5;1;EM13CHS106;12;conhecimentos critica diferentes diversas escolares informacoes linguagens praticas problemas significativa sociais vida;sim;0,200
+Caderno ISPN cap. 1;STS;3;EM13CHS306;12;comunidades diferentes economica impactos naturais planeta promocao recursos sistemas socioeconomicos sustentabilidade uso;não;0,800
+Caderno ISPN cap. 1;e5;4;EM13CHS306;12;comunidades diferentes economica impactos naturais planeta promocao recursos sistemas socioeconomicos sustentabilidade uso;não;0,800
+Dissertação Motta (2021);e5;4;EM13CNT301;13;avaliar cientifica construir dados instrumentos interpretar modelos perspectiva problema questoes resultados situacoes sob;sim;0,200
+Artigo Pereira e Oliveira-Silva (2026);e5;3;EM13CHS306;13;adocao comunidades contextualizar diferentes economica impactos naturais promocao recursos socioambiental socioeconomicos sustentabilidade uso;não;0,600
+Caderno ISPN cap. 3;e5;4;EM13CHS301;13;areas caracteristicas comunidades consumo diferentes habitos individuais praticas producao residuos responsavel selecionar sustentabilidade;não;0,600
+Artigo Braga et al. (2019);e5;2;EM13LP34;14;artigo campo cientifica cientifico conhecimento conhecimentos considerando contexto mapas pesquisas processos producao significativos texto;sim;0,200
+Artigo Braga et al. (2019);STS;2;EM13LP34;14;artigo campo cientifica cientifico conhecimento conhecimentos considerando contexto mapas pesquisas processos producao significativos texto;sim;0,200
+Dissertação Ana Maria (2020);e5;5;EM13CNT303;15;apresentacao ciencias cientifica coerencia considerando dados diferentes disponiveis divulgacao graficos informacoes midias natureza tanto textos;sim;0,200
+Caderno ISPN cap. 3;STS;3;EM13CNT203;15;base ciclos corpo ecossistemas efeitos energia humano impactos manutencao materia realidade seres uso vida vivos;não;0,600
+E-book Santos et al. cap. 2;STS;5;EM13CHS302;16;agroextrativistas ambientes analisar analise atividades avaliar diferentes economicos exploracao indigenas naturais populacoes quilombolas recursos tradicionais vida;não;0,400
+Artigo Braga et al. (2019);STS;1;EM13LP14;18;ampliar analisar campo construcao culturais desses elementos espaco foco imagens ocupacao partir possibilidades referencias relacoes sentido sentidos vetor;sim;0,200
+Dissertação Niltônio (2022);STS;2;EM13CHS102;19;agentes ambientais analisar circunstancias conceituais criticamente culturais desenvolvimento discursos discutir economicas evolucao historicas historico identificar matrizes politicas significado sociais;sim;0,400
+Dissertação Motta (2021);e5;3;EM13LP25;20;alternativas apresentacao caso coletivos comum considerando diante direta discurso discussao enfatiza entendimento escola estrategias etica fazer for propostas referencia tempo;sim;0,200
+Artigo Pereira e Oliveira-Silva (2026);STS;1;EM13CHS601;20;acoes analisar brasil considerando contemporaneo contexto culturais desses economica historia identificar incluindo indigenas pais populacoes povos promovendo reducao sociais social;não;0,600
+Dissertação Ana Maria (2020);e5;1;EM13LP34;22;apresentacoes campo cientifica cientifico comunicacoes conhecimento conhecimentos considerando contexto divulgacao mesas pesquisas processos producao produzir redondas relato relatorio resultados texto textos utilizando;sim;0,200
+Dissertação Ana Maria (2020);STS;1;EM13LP34;22;apresentacoes campo cientifica cientifico comunicacoes conhecimento conhecimentos considerando contexto divulgacao mesas pesquisas processos producao produzir redondas relato relatorio resultados texto textos utilizando;sim;0,200
