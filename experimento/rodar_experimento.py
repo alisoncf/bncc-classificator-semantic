@@ -17,8 +17,10 @@ Uso (a partir da raiz do repositório):
     python experimento/rodar_experimento.py --pasta CAMINHO/DOCS --metadados CAMINHO/metadados.json
 
 metadados.json (opcional) segue o formato de data/rotulados.exemplo.json:
-    [{"arquivo": "doc1.pdf", "titulo": "...", "resumo": "..."}, ...]
-Sem metadados, os documentos entram sem título e resumo.
+    [{"arquivo": "doc1.pdf", "titulo": "...", "resumo": "...", "paginas": [17, 63]}, ...]
+"paginas" (opcional, só PDF) limita o texto a um intervalo de páginas do arquivo
+(numeração do leitor de PDF, 1 = primeira folha), para excluir pré-textuais,
+referências e anexos. Sem metadados, os documentos entram sem título e resumo.
 
 Saídas em experimento/resultados/:
     top5.csv                 planilha completa (documento, método, posição, ...)
@@ -30,6 +32,7 @@ Saídas em experimento/resultados/:
 
 import argparse
 import csv
+import hashlib
 import json
 import random
 import re
@@ -130,9 +133,18 @@ def carregar_documentos(pasta: Path, metadados: Path | None) -> list[dict]:
     for p in arquivos:
         rel = p.relative_to(pasta).as_posix()
         m = meta.get(rel) or meta.get(p.name) or {}
+        paginas = m.get("paginas")
+        if paginas and p.suffix.lower() == ".pdf":
+            pdf = e5.pymupdf.open(str(p))
+            texto = "".join(pdf[i].get_text() for i in range(paginas[0] - 1, paginas[1])).strip()
+            pdf.close()
+        else:
+            texto = e5.extrair_texto(str(p))
         docs.append({
             "documento": rel,
-            "texto": e5.extrair_texto(str(p)),
+            "texto": texto,
+            "paginas": paginas,
+            "sha256": hashlib.sha256(p.read_bytes()).hexdigest(),
             "titulo": (m.get("titulo") or "").strip() or None,
             "resumo": (m.get("resumo") or "").strip() or None,
         })
@@ -337,7 +349,8 @@ def main():
         "torch": torch.__version__, "transformers": __import__("transformers").__version__,
         "sklearn": __import__("sklearn").__version__,
         "metodos": info,
-        "documentos": [{"documento": d["documento"], "caracteres": len(d["texto"]),
+        "documentos": [{"documento": d["documento"], "sha256": d["sha256"], "paginas": d["paginas"],
+                        "caracteres": len(d["texto"]),
                         "tem_titulo": bool(d["titulo"]), "tem_resumo": bool(d["resumo"])} for d in docs],
         "pares_unicos_avaliacao": len(pares), "linhas_planilha": len(linhas),
     }

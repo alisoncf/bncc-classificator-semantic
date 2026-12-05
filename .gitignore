@@ -27,3 +27,7 @@ Thumbs.db
 # IDEs
 .vscode/
 .idea/
+
+# Documentos do experimento (não versionar: direitos autorais e dados pessoais)
+experimento/documentos/*.pdf
+experimento/documentos/*.docx
