@@ -1,0 +1,219 @@
+{
+  "commit_codigo": "55b1485adf837e5c0dac3547be5b93661705f1d4-dirty",
+  "etapa": "EM",
+  "n_habilidades": 209,
+  "top_n": 5,
+  "semente_embaralhamento": 20261205,
+  "torch": "2.13.0+cpu",
+  "transformers": "5.16.1",
+  "sklearn": "1.6.1",
+  "metodos": {
+    "TF-IDF": {
+      "vetorizador": "sklearn TfidfVectorizer",
+      "lowercase": true,
+      "strip_accents": "unicode",
+      "stopwords": "lista própria (137 palavras)",
+      "token_pattern": "(?u)\\b[^\\W\\d_]{2,}\\b",
+      "sublinear_tf": true,
+      "norm": "l2",
+      "idf_ajustado_em": "209 habilidades EM + documentos",
+      "texto_habilidade": "texto_embedding",
+      "texto_documento": "título + resumo + texto",
+      "vocabulario": 12143
+    },
+    "STS": {
+      "modelo": "rufimelo/bert-large-portuguese-cased-sts",
+      "revisao": "e5c615d0dd46078764b7f58835b95af95f153e95",
+      "chunk_size": 400,
+      "chunk_overlap": 50,
+      "max_tokens": 512,
+      "peso_chunks": 0.5,
+      "peso_resumo": 0.5,
+      "referencia": "scripts/classificar_documento.py e gerar_embeddings_bncc.py no commit 6753f9b"
+    },
+    "e5": {
+      "modelo": "intfloat/multilingual-e5-base",
+      "revisao": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "chunk_size": 400,
+      "chunk_overlap": 50,
+      "top_chunks": 3,
+      "peso_chunks": 0.5,
+      "peso_resumo": 0.5,
+      "vetores_habilidades": "bncc_embeddings.npz"
+    }
+  },
+  "documentos": [
+    {
+      "documento": "Dissertação Ana Maria (2020)",
+      "arquivo": "Dissertacao_Ana_Maria_2020.pdf",
+      "sha256": "3d24f39b5c01eca1e459ff1c65ce12afc66292ead0185d448f5cb31abe597fbb",
+      "paginas": [
+        [
+          17,
+          63
+        ]
+      ],
+      "caracteres": 96919,
+      "tem_titulo": true,
+      "tem_resumo": true
+    },
+    {
+      "documento": "Dissertação Niltônio (2022)",
+      "arquivo": "NiltonioCarrijoFlores_Corrigida.pdf",
+      "sha256": "de40be1baf1fdb4459a31530ebfaf44701ab25c537ad92de89ca4a9c4795686d",
+      "paginas": [
+        [
+          17,
+          82
+        ]
+      ],
+      "caracteres": 147514,
+      "tem_titulo": true,
+      "tem_resumo": true
+    },
+    {
+      "documento": "Caderno ISPN cap. 1",
+      "arquivo": "ISPN-Caderno-Didatico-I.pdf",
+      "sha256": "91ad3ba304a9ced2cbf38a424dc38fe80f38a45c79888ac1473f8ad2045bdc5c",
+      "paginas": [
+        [
+          17,
+          57
+        ]
+      ],
+      "caracteres": 55256,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "Caderno ISPN cap. 2",
+      "arquivo": "ISPN-Caderno-Didatico-I.pdf",
+      "sha256": "91ad3ba304a9ced2cbf38a424dc38fe80f38a45c79888ac1473f8ad2045bdc5c",
+      "paginas": [
+        [
+          59,
+          81
+        ]
+      ],
+      "caracteres": 34379,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "Caderno ISPN cap. 3",
+      "arquivo": "ISPN-Caderno-Didatico-I.pdf",
+      "sha256": "91ad3ba304a9ced2cbf38a424dc38fe80f38a45c79888ac1473f8ad2045bdc5c",
+      "paginas": [
+        [
+          83,
+          128
+        ]
+      ],
+      "caracteres": 71091,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "Artigo Braga et al. (2019)",
+      "arquivo": "vanessajdasilva,+1957_1970_Braga_Otto_Alves_Pinheiro.pdf",
+      "sha256": "711a8c35e7eda6a87b71c18a8c2ae7efa025e0a398c8d28ef2eaf2001701830a",
+      "paginas": [
+        [
+          2,
+          12
+        ]
+      ],
+      "caracteres": 27026,
+      "tem_titulo": true,
+      "tem_resumo": true
+    },
+    {
+      "documento": "E-book Santos et al. cap. 2",
+      "arquivo": "Santosetal2025_sequenciasDidaticas_ebook_PDF.pdf",
+      "sha256": "026344cb3132996d3fc6f663885c76271f6f8694af4dc88e4b68484545dfa649",
+      "paginas": [
+        [
+          21,
+          32
+        ]
+      ],
+      "caracteres": 29723,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "E-book Santos et al. cap. 5",
+      "arquivo": "Santosetal2025_sequenciasDidaticas_ebook_PDF.pdf",
+      "sha256": "026344cb3132996d3fc6f663885c76271f6f8694af4dc88e4b68484545dfa649",
+      "paginas": [
+        [
+          57,
+          66
+        ]
+      ],
+      "caracteres": 19655,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "Dissertação Motta (2021)",
+      "arquivo": "DISSERTAÇÃO ANA CAROLINA DE OLIVEIRA MOTTA.pdf",
+      "sha256": "b4e21da2ddb1a990de4ba58dd1198ef29118cf13a4a06a66509c1007bdc2f4eb",
+      "paginas": [
+        [
+          15,
+          16
+        ],
+        [
+          19,
+          35
+        ],
+        [
+          40,
+          65
+        ],
+        [
+          70,
+          78
+        ],
+        [
+          85,
+          86
+        ]
+      ],
+      "caracteres": 126610,
+      "tem_titulo": true,
+      "tem_resumo": false
+    },
+    {
+      "documento": "Artigo Pereira e Oliveira-Silva (2026)",
+      "arquivo": "587_611_1183.pdf",
+      "sha256": "ef5165f373380f57f00a20ae01f585bd58dcceab65aaafa65b48a6cfe482ff73",
+      "paginas": [
+        [
+          2,
+          18
+        ]
+      ],
+      "caracteres": 54996,
+      "tem_titulo": true,
+      "tem_resumo": true
+    },
+    {
+      "documento": "Capítulo Dias e Almeida (2021)",
+      "arquivo": "210203346.pdf",
+      "sha256": "fe10e288d2792eb007972ed3add44eeff3e110bf09357816d9a56ea1caa4f5f4",
+      "paginas": [
+        [
+          3,
+          11
+        ]
+      ],
+      "caracteres": 25330,
+      "tem_titulo": true,
+      "tem_resumo": true
+    }
+  ],
+  "pares_unicos_avaliacao": 126,
+  "linhas_planilha": 165
+}

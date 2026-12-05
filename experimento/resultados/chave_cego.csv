@@ -1,0 +1,166 @@
+﻿id;documento;código;método;posição;similaridade
+A001;Capítulo Dias e Almeida (2021);EM13LP01;STS;5;0,5959
+A001;Capítulo Dias e Almeida (2021);EM13LP01;TF-IDF;1;0,0943
+A002;E-book Santos et al. cap. 2;EM13CHS306;STS;1;0,5314
+A002;E-book Santos et al. cap. 2;EM13CHS306;e5;4;0,8293
+A003;Caderno ISPN cap. 3;EM13CHS301;e5;4;0,8270
+A004;Dissertação Motta (2021);EM13LP09;STS;4;0,5486
+A004;Dissertação Motta (2021);EM13LP09;e5;2;0,8288
+A005;Artigo Pereira e Oliveira-Silva (2026);EM13LGG401;e5;4;0,8275
+A006;E-book Santos et al. cap. 2;EM13CHS604;TF-IDF;4;0,0662
+A007;Dissertação Niltônio (2022);EM13CHS302;STS;1;0,6698
+A007;Dissertação Niltônio (2022);EM13CHS302;e5;1;0,8439
+A008;Caderno ISPN cap. 2;EM13CHS306;STS;1;0,6918
+A008;Caderno ISPN cap. 2;EM13CHS306;e5;2;0,8404
+A009;Capítulo Dias e Almeida (2021);EM13LP48;STS;2;0,6373
+A009;Capítulo Dias e Almeida (2021);EM13LP48;TF-IDF;2;0,0704
+A009;Capítulo Dias e Almeida (2021);EM13LP48;e5;2;0,8280
+A010;E-book Santos et al. cap. 2;EM13CHS302;STS;5;0,4776
+A011;Artigo Braga et al. (2019);EM13CO09;TF-IDF;3;0,0792
+A012;Caderno ISPN cap. 2;EM13LGG604;TF-IDF;3;0,0726
+A013;Dissertação Niltônio (2022);EM13CNT306;e5;3;0,8390
+A014;Caderno ISPN cap. 2;EM13CNT310;TF-IDF;5;0,0635
+A015;E-book Santos et al. cap. 5;EM13MAT309;TF-IDF;3;0,0737
+A015;E-book Santos et al. cap. 5;EM13MAT309;e5;4;0,8330
+A016;E-book Santos et al. cap. 5;EM13MAT506;e5;3;0,8334
+A017;E-book Santos et al. cap. 5;EM13MAT201;TF-IDF;4;0,0723
+A018;Artigo Pereira e Oliveira-Silva (2026);EM13CHS601;STS;1;0,6379
+A019;Artigo Pereira e Oliveira-Silva (2026);EM13CHS302;STS;3;0,6317
+A019;Artigo Pereira e Oliveira-Silva (2026);EM13CHS302;TF-IDF;1;0,0953
+A019;Artigo Pereira e Oliveira-Silva (2026);EM13CHS302;e5;1;0,8338
+A020;Dissertação Motta (2021);EM13CHS302;STS;2;0,5655
+A021;E-book Santos et al. cap. 5;EM13MAT301;STS;2;0,6406
+A021;E-book Santos et al. cap. 5;EM13MAT301;e5;5;0,8330
+A022;E-book Santos et al. cap. 2;EM13CNT304;STS;4;0,4938
+A022;E-book Santos et al. cap. 2;EM13CNT304;TF-IDF;5;0,0653
+A023;Dissertação Ana Maria (2020);EM13LP45;STS;3;0,6004
+A024;Dissertação Niltônio (2022);EM13CHS102;STS;2;0,6607
+A025;Dissertação Ana Maria (2020);EM13LP18;TF-IDF;4;0,0696
+A026;E-book Santos et al. cap. 2;EM13LP30;TF-IDF;2;0,0673
+A027;Capítulo Dias e Almeida (2021);EM13LP07;STS;4;0,6036
+A028;Dissertação Niltônio (2022);EM13CHS601;STS;3;0,6547
+A028;Dissertação Niltônio (2022);EM13CHS601;TF-IDF;3;0,0811
+A028;Dissertação Niltônio (2022);EM13CHS601;e5;4;0,8382
+A029;Caderno ISPN cap. 1;EM13CNT105;e5;3;0,8319
+A030;Artigo Braga et al. (2019);EM13CHS103;STS;4;0,6418
+A031;Artigo Pereira e Oliveira-Silva (2026);EM13CHS401;TF-IDF;3;0,0833
+A032;Dissertação Niltônio (2022);EM13LP52;STS;5;0,6427
+A033;Caderno ISPN cap. 1;EM13CHS105;STS;4;0,4471
+A034;Artigo Pereira e Oliveira-Silva (2026);EM13CO09;TF-IDF;5;0,0732
+A035;Caderno ISPN cap. 3;EM13CNT106;TF-IDF;5;0,0532
+A036;Artigo Braga et al. (2019);EM13LP14;STS;1;0,6899
+A037;Caderno ISPN cap. 1;EM13CNT304;TF-IDF;5;0,0546
+A038;E-book Santos et al. cap. 5;EM13LP14;STS;3;0,6363
+A039;E-book Santos et al. cap. 2;EM13LP28;TF-IDF;1;0,0876
+A040;Caderno ISPN cap. 1;EM13CHS306;STS;3;0,4556
+A040;Caderno ISPN cap. 1;EM13CHS306;e5;4;0,8301
+A041;Caderno ISPN cap. 1;EM13CNT206;STS;2;0,4666
+A041;Caderno ISPN cap. 1;EM13CNT206;e5;1;0,8363
+A042;Capítulo Dias e Almeida (2021);EM13LP52;STS;1;0,6744
+A042;Capítulo Dias e Almeida (2021);EM13LP52;TF-IDF;4;0,0628
+A042;Capítulo Dias e Almeida (2021);EM13LP52;e5;5;0,8258
+A043;Dissertação Niltônio (2022);EM13CHS401;TF-IDF;2;0,0846
+A044;Artigo Pereira e Oliveira-Silva (2026);EM13CHS205;TF-IDF;4;0,0745
+A045;Artigo Pereira e Oliveira-Silva (2026);EM13CHS102;STS;5;0,6204
+A045;Artigo Pereira e Oliveira-Silva (2026);EM13CHS102;e5;2;0,8320
+A046;Caderno ISPN cap. 1;EM13CHS204;TF-IDF;4;0,0556
+A047;Artigo Pereira e Oliveira-Silva (2026);EM13CHS304;e5;5;0,8275
+A048;Caderno ISPN cap. 2;EM13CHS301;e5;5;0,8309
+A049;Caderno ISPN cap. 2;EM13CHS302;STS;2;0,6512
+A049;Caderno ISPN cap. 2;EM13CHS302;TF-IDF;1;0,0781
+A049;Caderno ISPN cap. 2;EM13CHS302;e5;1;0,8433
+A050;Caderno ISPN cap. 1;EM13CHS203;e5;5;0,8293
+A051;Dissertação Niltônio (2022);EM13CHS204;TF-IDF;5;0,0805
+A052;E-book Santos et al. cap. 5;EM13CNT303;TF-IDF;5;0,0646
+A053;E-book Santos et al. cap. 5;EM13CO09;TF-IDF;1;0,0746
+A054;Caderno ISPN cap. 2;EM13CHS205;e5;4;0,8310
+A055;Caderno ISPN cap. 2;EM13CNT208;STS;5;0,5249
+A056;E-book Santos et al. cap. 2;EM13CNT206;STS;3;0,4962
+A056;E-book Santos et al. cap. 2;EM13CNT206;e5;1;0,8383
+A057;Dissertação Ana Maria (2020);EM13CNT302;STS;5;0,5947
+A057;Dissertação Ana Maria (2020);EM13CNT302;TF-IDF;3;0,0709
+A057;Dissertação Ana Maria (2020);EM13CNT302;e5;2;0,8407
+A058;Caderno ISPN cap. 3;EM13MAT307;STS;5;0,4816
+A059;Dissertação Niltônio (2022);EM13LP01;TF-IDF;1;0,0864
+A060;E-book Santos et al. cap. 2;EM13CO09;TF-IDF;3;0,0672
+A061;E-book Santos et al. cap. 2;EM13CNT105;e5;3;0,8302
+A062;Dissertação Ana Maria (2020);EM13LP34;STS;1;0,6416
+A062;Dissertação Ana Maria (2020);EM13LP34;e5;1;0,8449
+A063;Dissertação Ana Maria (2020);EM13CNT303;e5;5;0,8392
+A064;Artigo Pereira e Oliveira-Silva (2026);EM13LP52;STS;2;0,6365
+A065;Artigo Braga et al. (2019);EM13LGG704;TF-IDF;5;0,0724
+A066;E-book Santos et al. cap. 5;EM13MAT505;e5;2;0,8340
+A067;Capítulo Dias e Almeida (2021);EM13LP38;e5;4;0,8261
+A068;Caderno ISPN cap. 2;EM13CNT309;TF-IDF;4;0,0673
+A069;Artigo Braga et al. (2019);EM13LGG604;TF-IDF;2;0,0859
+A070;Artigo Braga et al. (2019);EM13LP07;STS;5;0,6417
+A071;Caderno ISPN cap. 1;EM13CHS601;TF-IDF;2;0,0604
+A072;Capítulo Dias e Almeida (2021);EM13CHS601;TF-IDF;3;0,0653
+A073;Dissertação Motta (2021);EM13LP01;TF-IDF;4;0,0726
+A074;Dissertação Motta (2021);EM13LP38;e5;5;0,8270
+A075;Dissertação Motta (2021);EM13LP42;TF-IDF;3;0,0749
+A076;Capítulo Dias e Almeida (2021);EM13LP49;STS;3;0,6073
+A076;Capítulo Dias e Almeida (2021);EM13LP49;e5;3;0,8276
+A077;E-book Santos et al. cap. 5;EM13MAT508;e5;1;0,8377
+A078;E-book Santos et al. cap. 5;EM13CO15;STS;5;0,6294
+A079;Dissertação Ana Maria (2020);EM13LP44;STS;2;0,6215
+A080;Dissertação Motta (2021);EM13CNT206;STS;3;0,5546
+A080;Dissertação Motta (2021);EM13CNT206;TF-IDF;2;0,0795
+A080;Dissertação Motta (2021);EM13CNT206;e5;1;0,8298
+A081;Dissertação Niltônio (2022);EM13LP34;e5;2;0,8406
+A082;Capítulo Dias e Almeida (2021);EM13LP15;TF-IDF;5;0,0611
+A083;Artigo Braga et al. (2019);EM13LP30;TF-IDF;1;0,1037
+A084;Caderno ISPN cap. 3;EM13CHS104;TF-IDF;3;0,0536
+A085;Capítulo Dias e Almeida (2021);EM13LP50;e5;1;0,8333
+A086;Dissertação Motta (2021);EM13LGG702;TF-IDF;1;0,0834
+A087;Dissertação Niltônio (2022);EM13CHS104;TF-IDF;4;0,0805
+A088;Dissertação Ana Maria (2020);EM13LP15;STS;4;0,5965
+A089;E-book Santos et al. cap. 2;EM13MAT511;e5;5;0,8286
+A090;Caderno ISPN cap. 2;EM13CNT101;TF-IDF;2;0,0731
+A091;Caderno ISPN cap. 1;EM13CNT208;STS;1;0,4817
+A092;Artigo Pereira e Oliveira-Silva (2026);EM13LP14;STS;4;0,6269
+A093;Artigo Braga et al. (2019);EM13LGG104;e5;5;0,8307
+A094;Artigo Braga et al. (2019);EM13LP34;STS;2;0,6484
+A094;Artigo Braga et al. (2019);EM13LP34;e5;2;0,8353
+A095;Caderno ISPN cap. 2;EM13CNT206;STS;3;0,5565
+A095;Caderno ISPN cap. 2;EM13CNT206;e5;3;0,8334
+A096;Caderno ISPN cap. 1;EM13CHS302;STS;5;0,4349
+A096;Caderno ISPN cap. 1;EM13CHS302;TF-IDF;1;0,0786
+A096;Caderno ISPN cap. 1;EM13CHS302;e5;2;0,8320
+A097;Caderno ISPN cap. 2;EM13CNT203;STS;4;0,5386
+A098;Caderno ISPN cap. 3;EM13CNT105;e5;5;0,8253
+A099;E-book Santos et al. cap. 5;EM13LP18;STS;1;0,6840
+A100;Caderno ISPN cap. 3;EM13CNT203;STS;3;0,4948
+A101;Caderno ISPN cap. 3;EM13CHS306;STS;1;0,6704
+A101;Caderno ISPN cap. 3;EM13CHS306;TF-IDF;2;0,0686
+A101;Caderno ISPN cap. 3;EM13CHS306;e5;2;0,8291
+A102;Artigo Braga et al. (2019);EM13CHS401;TF-IDF;4;0,0761
+A103;Dissertação Ana Maria (2020);EM13CNT306;e5;4;0,8393
+A104;Artigo Pereira e Oliveira-Silva (2026);EM13CHS306;e5;3;0,8276
+A105;Caderno ISPN cap. 1;EM13CNT203;TF-IDF;3;0,0595
+A106;E-book Santos et al. cap. 2;EM13CNT305;e5;2;0,8344
+A107;Dissertação Motta (2021);EM13CHS401;TF-IDF;5;0,0714
+A108;Artigo Braga et al. (2019);EM13LP09;e5;4;0,8318
+A109;Dissertação Motta (2021);EM13LP25;e5;3;0,8285
+A110;Dissertação Motta (2021);EM13CNT301;e5;4;0,8274
+A111;Dissertação Ana Maria (2020);EM13CO09;TF-IDF;5;0,0685
+A112;E-book Santos et al. cap. 5;EM13LP30;TF-IDF;2;0,0741
+A113;Dissertação Ana Maria (2020);EM13CHS106;TF-IDF;1;0,0845
+A113;Dissertação Ana Maria (2020);EM13CHS106;e5;3;0,8399
+A114;Artigo Braga et al. (2019);EM13LP44;STS;3;0,6458
+A115;Artigo Pereira e Oliveira-Silva (2026);EM13LGG604;TF-IDF;2;0,0866
+A116;Dissertação Ana Maria (2020);EM13LGG702;TF-IDF;2;0,0722
+A117;Caderno ISPN cap. 3;EM13CNT206;STS;4;0,4847
+A117;Caderno ISPN cap. 3;EM13CNT206;e5;3;0,8280
+A118;Caderno ISPN cap. 3;EM13CHS302;STS;2;0,6151
+A118;Caderno ISPN cap. 3;EM13CHS302;TF-IDF;1;0,0734
+A118;Caderno ISPN cap. 3;EM13CHS302;e5;1;0,8357
+A119;E-book Santos et al. cap. 2;EM13CNT203;STS;2;0,4998
+A120;Dissertação Motta (2021);EM13CNT203;STS;5;0,5317
+A121;E-book Santos et al. cap. 5;EM13MAT306;STS;4;0,6302
+A122;Artigo Braga et al. (2019);EM13CHS203;e5;3;0,8322
+A123;Dissertação Motta (2021);EM13CHS306;STS;1;0,5759
+A124;Caderno ISPN cap. 3;EM13CNT101;TF-IDF;4;0,0536
+A125;Dissertação Niltônio (2022);EM13CHS106;STS;4;0,6451
+A125;Dissertação Niltônio (2022);EM13CHS106;e5;5;0,8366
+A126;Artigo Braga et al. (2019);EM13CHS106;e5;1;0,8384
